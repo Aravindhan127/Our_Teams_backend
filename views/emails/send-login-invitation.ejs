@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .email-container {
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .email-header {
+            text-align: center;
+            background: linear-gradient(to right, #682C8B, #E51E79);
+            padding: 20px 10px;
+            color: #ffffff;
+        }
+
+        .email-header img {
+            max-width: 100px;
+            margin-bottom: 10px;
+        }
+
+        .email-content {
+            padding: 20px 30px;
+        }
+
+        .button-container {
+            text-align: center;
+            color: white;
+            margin: 20px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(to right, #682C8B, #E51E79);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .email-footer {
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 12px;
+            color: #777;
+            background-color: #f9f9f9;
+        }
+
+        .header {
+            background: linear-gradient(to right, #682C8B, #E51E79);
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <div class="header">
+                <h1>Welcome to <%= appName %>
+                </h1>
+            </div>
+        </div>
+
+        <div class="email-content">
+            <p>Dear <%= adminName %>,</p>
+            <p>Welcome to <strong>HiQLynks</strong>! We're excited to have you join us.</p>
+            <p>Your account has been successfully created. You can now access your HiQLynks dashboard at:</p>
+            <div class="button-container">
+                <a href="<%= dashboardUrl %>" class="button">Setup Account</a>
+            </div>
+            <p><strong>Email:</strong>
+                <%= email %>
+            </p>
+            <!-- <p><strong>Password:</strong>
+                <%= password %>
+            </p> -->
+            <p>If you have any questions, please don't hesitate to contact our support team at info@lynksapp.com.</p>
+            <p>Best Regards,<br>The <%= appName %> Team</p>
+        </div>
+    </div>
+</body>
+
+</html>

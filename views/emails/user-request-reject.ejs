@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include ('./header') %>
+
+    <body>
+        <table width="100%">
+            <tr>
+                <td style="padding: 20px;">
+                    <p>Dear <%= userName %>,</p>
+                    <p>We regret to inform you that your registration has not been approved at this time. While we value
+                        your interest in joining our alumni community, we were unable to verify your registration
+                        successfully.</p>
+                    <br>
+
+                    <% if (rejectionNote) { %>
+                        <p><strong>Reason for Rejection:</strong></p>
+                        <p>
+                            <%= rejectionNote %>
+                        </p>
+                        <br>
+                        <% } %>
+
+                            <p>If you or an authorized user did not initiate this action, please contact us at
+                                info@lynksapp.com.</p>
+                            <br>
+
+                            <p>Best Regards,<br>
+                                <%= orgName %> Alumni Team
+                            </p>
+                </td>
+            </tr>
+        </table>
+    </body>
+
+</html>

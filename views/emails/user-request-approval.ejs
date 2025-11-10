@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include ('./header') %>
+
+    <body>
+        <table width="100%">
+            <tr>
+                <td style="padding: 20px;">
+                    <p>Dear <%= userName %>,</p>
+                    <p>Congratulations! Your registration has been successfully verified. We are excited to have you as
+                        part of our vibrant alumni community!
+                    </p>
+                    <br>
+                    <p>What’s Next? </p>
+                    <p>Explore the Platform: Start connecting with fellow alumni, join events, and explore exclusive
+                        opportunities.</p>
+                    <p>Update Your Profile: Enhance your experience by completing your profile and sharing your latest
+                        achievements. </p>
+                    <p>Stay Connected: You can now access all the features and resources available to you on HiQLynks.
+                    </p>
+                    <p>If you have any questions or need assistance, feel free to reach out to us at <%= adminEmail %>
+                    </p>
+                    <br>
+
+                    <p>We look forward to seeing you engage and thrive within our community! </p>
+                    <br>
+
+                    <p>If you or an authorized user did not initiate this action, please contact us at
+                        info@lynksapp.com.</p>
+                    <br>
+
+                    <p>Best Regards,<br>
+                        Alumni Coordinator
+                        <%= orgName %>
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </body>
+
+</html>

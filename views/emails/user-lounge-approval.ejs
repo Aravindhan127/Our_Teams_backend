@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include ('./header') %>
+
+    <body>
+        <table width="100%">
+            <tr>
+                <td class="header">
+                    <h1>Welcome to <%= appName %>
+                    </h1>
+                </td>
+            </tr>
+            <tr>
+                <td style="padding: 20px;">
+                    <p>Dear, <%= userName %>
+                    </p>
+
+                    <p>Good news! Your recent post titled "<%= title %>" has been reviewed and approved by the
+                            moderation
+                            team.</p>
+                    <p>Your post is now live and visible to the community.</p>
+                    <p>We appreciate your contribution and encourage you to continue sharing your thoughts and engaging
+                        in meaningful discussions.</p>
+                    <p>If you have any questions or need support, feel free to reach out to us at [support email].</p>
+                    <p>Thank you for being an active part of our community!</p>
+                    <p></p>
+                    <p>Warm regards,<br>
+                        Admin - Alumni Department
+                    <p>
+                        <%= orgName %>
+                    </p>
+                    <p>
+                        <%= websiteUrl %>
+                    </p>
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include ('./header') %>
+
+    <body>
+        <table width="100%">
+            <tr>
+
+                <p>Dear <%= userName %>,</p>
+                <p>Thank you for registering with <%= orgName %>
+                </p>
+                <br>
+                <p>We have received your registration request and it is currently pending approval.</p>
+                <p>We will notify you once a decision has been made.</p>
+                <br>
+
+                <p>If any additional information is required, we will reach out to you directly.</p>
+                <p>Warm regards,<br>
+                    <%= deptName %>,<br>
+                        <%= orgName %>,<br>
+                            <%= orgEmail %>,<br>
+                                <%= websiteUrl %>
+                </p>
+
+            </tr>
+        </table>
+    </body>
+
+</html>
